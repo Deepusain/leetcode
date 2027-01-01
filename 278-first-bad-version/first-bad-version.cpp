@@ -5,11 +5,11 @@ class Solution {
 public:
     int firstBadVersion(int n) {
         int l=1;
-        int r=n;
-        while(l<r){
-            int m = l + (r - l) / 2;
+        // int r=n;
+        while(l<n){
+            int m = l + (n - l) / 2;
             if(isBadVersion(m)){
-                r=m;
+                n=m;
             }else{
                 l=m+1;
             }
